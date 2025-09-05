@@ -1,0 +1,41 @@
+[project]
+name = "projetos"
+version = "0.1.0"
+description = "Modelo de projeto Python com Black, Ruff e Isort"
+authors = [{ name = "Pedro", email = "pedro.rogerio@outlook.com.br" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.1.0"
+isort = "^6.0.1"
+ruff = "^0.12.11"
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+multi_line_output = 3
+include_trailing_comma = true
+force_grid_wrap = 0
+use_parentheses = true
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+fix = true
+show-fixes = true
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.poetry.scripts]
+formatar = "scripts.formatar:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

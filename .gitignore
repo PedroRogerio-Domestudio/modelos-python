@@ -1,0 +1,45 @@
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# 📦 Poetry
+poetry.lock
+*.lock
+
+# 🧪 Testes
+htmlcov/
+.coverage
+.cache/
+.pytest_cache/
+
+# 🧠 VS Code
+.vscode/
+*.code-workspace
+
+# 📁 Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# 📦 Pacotes e builds
+dist/
+build/
+*.whl
+
+# 🔧 Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# 💻 Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
